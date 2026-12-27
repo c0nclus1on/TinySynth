@@ -1,0 +1,7 @@
+services:
+  tinysynth:
+    build: .
+    image: tinysynth:local
+    restart: unless-stopped
+    ports:
+      - "${BIND_IP}:3000:80"
